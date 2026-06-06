@@ -1,0 +1,6 @@
+ID,Nama,Kategori,Harga,Komposisi,Tersedia
+1,Espresso,coffee,18000,"Biji Kopi, Air",true
+2,Matcha Latte,non-coffee,25000,"Matcha, Susu",true
+3,Americano,coffee,20000,"Espresso, Air",true
+4,Ayam Geprek,makanan,15000,"Ayam, Cili, Nasi",true
+5,Red Velvet,non-coffee,24000,"Serbuk Red Velvet, Susu",false
